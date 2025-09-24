@@ -1,0 +1,65 @@
+# ==============================
+# Xcode
+# ==============================
+# Build generated
+build/
+DerivedData/
+
+# User settings
+*.xcworkspace/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Scheme files (如果你希望忽略個人方案設定)
+xcshareddata/
+
+# ==============================
+# CocoaPods
+# ==============================
+Pods/
+
+# ==============================
+# Carthage
+# ==============================
+Carthage/Build/
+
+# ==============================
+# Swift Package Manager
+# ==============================
+.build/
+Packages/
+.swiftpm/
+
+# ==============================
+# macOS
+# ==============================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon?
+Icon?
+
+# ==============================
+# Logs & Temp
+# ==============================
+*.log
+*.swp
+*.tmp
+*.lock
+
+# ==============================
+# Certificates & Profiles
+# ==============================
+*.p12
+*.mobileprovision
+*.cer
+*.der
+*.key
+
+# ==============================
+# Other
+# ==============================
+*.moved-aside
+*.xcuserdatad
