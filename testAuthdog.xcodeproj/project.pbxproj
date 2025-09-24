@@ -1,0 +1,697 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		933EB81E2E83D70B0080195D /* Moya in Frameworks */ = {isa = PBXBuildFile; productRef = 933EB81D2E83D70B0080195D /* Moya */; };
+		9341EF1E2E8285A600981A35 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 9341EF1D2E8285A600981A35 /* GoogleService-Info.plist */; };
+		9341EF242E82909B00981A35 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 9341EF232E82909B00981A35 /* FirebaseCore */; };
+		9341EF262E8293D100981A35 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 9341EF252E8293D100981A35 /* GoogleSignIn */; };
+		9341EF282E8293D100981A35 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 9341EF272E8293D100981A35 /* GoogleSignInSwift */; };
+		9341EF2A2E82959E00981A35 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 9341EF292E82959E00981A35 /* FirebaseAuth */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9341EEEF2E80F30900981A35 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9341EED82E80F30800981A35 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9341EEDF2E80F30800981A35;
+			remoteInfo = testAuthdog;
+		};
+		9341EEF92E80F30900981A35 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9341EED82E80F30800981A35 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9341EEDF2E80F30800981A35;
+			remoteInfo = testAuthdog;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		9341EEE02E80F30800981A35 /* testAuthdog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = testAuthdog.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9341EEEE2E80F30900981A35 /* testAuthdogTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = testAuthdogTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9341EEF82E80F30900981A35 /* testAuthdogUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = testAuthdogUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9341EF1D2E8285A600981A35 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		9341EF1B2E81542E00981A35 /* Exceptions for "testAuthdog" folder in "testAuthdog" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 9341EEDF2E80F30800981A35 /* testAuthdog */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		9341EEE22E80F30800981A35 /* testAuthdog */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				9341EF1B2E81542E00981A35 /* Exceptions for "testAuthdog" folder in "testAuthdog" target */,
+			);
+			path = testAuthdog;
+			sourceTree = "<group>";
+		};
+		9341EEF12E80F30900981A35 /* testAuthdogTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = testAuthdogTests;
+			sourceTree = "<group>";
+		};
+		9341EEFB2E80F30900981A35 /* testAuthdogUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = testAuthdogUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9341EEDD2E80F30800981A35 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9341EF282E8293D100981A35 /* GoogleSignInSwift in Frameworks */,
+				9341EF242E82909B00981A35 /* FirebaseCore in Frameworks */,
+				9341EF262E8293D100981A35 /* GoogleSignIn in Frameworks */,
+				933EB81E2E83D70B0080195D /* Moya in Frameworks */,
+				9341EF2A2E82959E00981A35 /* FirebaseAuth in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9341EEEB2E80F30900981A35 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9341EEF52E80F30900981A35 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9341EED72E80F30800981A35 = {
+			isa = PBXGroup;
+			children = (
+				9341EF1D2E8285A600981A35 /* GoogleService-Info.plist */,
+				9341EEE22E80F30800981A35 /* testAuthdog */,
+				9341EEF12E80F30900981A35 /* testAuthdogTests */,
+				9341EEFB2E80F30900981A35 /* testAuthdogUITests */,
+				9341EF222E82909B00981A35 /* Frameworks */,
+				9341EEE12E80F30800981A35 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9341EEE12E80F30800981A35 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9341EEE02E80F30800981A35 /* testAuthdog.app */,
+				9341EEEE2E80F30900981A35 /* testAuthdogTests.xctest */,
+				9341EEF82E80F30900981A35 /* testAuthdogUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9341EF222E82909B00981A35 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9341EEDF2E80F30800981A35 /* testAuthdog */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9341EF022E80F30900981A35 /* Build configuration list for PBXNativeTarget "testAuthdog" */;
+			buildPhases = (
+				9341EEDC2E80F30800981A35 /* Sources */,
+				9341EEDD2E80F30800981A35 /* Frameworks */,
+				9341EEDE2E80F30800981A35 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				9341EEE22E80F30800981A35 /* testAuthdog */,
+			);
+			name = testAuthdog;
+			packageProductDependencies = (
+				9341EF232E82909B00981A35 /* FirebaseCore */,
+				9341EF252E8293D100981A35 /* GoogleSignIn */,
+				9341EF272E8293D100981A35 /* GoogleSignInSwift */,
+				9341EF292E82959E00981A35 /* FirebaseAuth */,
+				933EB81D2E83D70B0080195D /* Moya */,
+			);
+			productName = testAuthdog;
+			productReference = 9341EEE02E80F30800981A35 /* testAuthdog.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9341EEED2E80F30900981A35 /* testAuthdogTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9341EF052E80F30900981A35 /* Build configuration list for PBXNativeTarget "testAuthdogTests" */;
+			buildPhases = (
+				9341EEEA2E80F30900981A35 /* Sources */,
+				9341EEEB2E80F30900981A35 /* Frameworks */,
+				9341EEEC2E80F30900981A35 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9341EEF02E80F30900981A35 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9341EEF12E80F30900981A35 /* testAuthdogTests */,
+			);
+			name = testAuthdogTests;
+			packageProductDependencies = (
+			);
+			productName = testAuthdogTests;
+			productReference = 9341EEEE2E80F30900981A35 /* testAuthdogTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9341EEF72E80F30900981A35 /* testAuthdogUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9341EF082E80F30900981A35 /* Build configuration list for PBXNativeTarget "testAuthdogUITests" */;
+			buildPhases = (
+				9341EEF42E80F30900981A35 /* Sources */,
+				9341EEF52E80F30900981A35 /* Frameworks */,
+				9341EEF62E80F30900981A35 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9341EEFA2E80F30900981A35 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9341EEFB2E80F30900981A35 /* testAuthdogUITests */,
+			);
+			name = testAuthdogUITests;
+			packageProductDependencies = (
+			);
+			productName = testAuthdogUITests;
+			productReference = 9341EEF82E80F30900981A35 /* testAuthdogUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9341EED82E80F30800981A35 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					9341EEDF2E80F30800981A35 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					9341EEED2E80F30900981A35 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 9341EEDF2E80F30800981A35;
+					};
+					9341EEF72E80F30900981A35 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 9341EEDF2E80F30800981A35;
+					};
+				};
+			};
+			buildConfigurationList = 9341EEDB2E80F30800981A35 /* Build configuration list for PBXProject "testAuthdog" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9341EED72E80F30800981A35;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9341EF1C2E82381F00981A35 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				9341EF1F2E82889400981A35 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				933EB81C2E83D6D60080195D /* XCRemoteSwiftPackageReference "Moya" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9341EEE12E80F30800981A35 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9341EEDF2E80F30800981A35 /* testAuthdog */,
+				9341EEED2E80F30900981A35 /* testAuthdogTests */,
+				9341EEF72E80F30900981A35 /* testAuthdogUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9341EEDE2E80F30800981A35 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9341EF1E2E8285A600981A35 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9341EEEC2E80F30900981A35 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9341EEF62E80F30900981A35 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9341EEDC2E80F30800981A35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9341EEEA2E80F30900981A35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9341EEF42E80F30900981A35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9341EEF02E80F30900981A35 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9341EEDF2E80F30800981A35 /* testAuthdog */;
+			targetProxy = 9341EEEF2E80F30900981A35 /* PBXContainerItemProxy */;
+		};
+		9341EEFA2E80F30900981A35 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9341EEDF2E80F30800981A35 /* testAuthdog */;
+			targetProxy = 9341EEF92E80F30900981A35 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		9341EF002E80F30900981A35 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9341EF012E80F30900981A35 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		9341EF032E80F30900981A35 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = testAuthdog/testAuthdog.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VM47TH8GT9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = testAuthdog/Info.plist;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qpay.testAuthdog;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		9341EF042E80F30900981A35 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = testAuthdog/testAuthdog.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VM47TH8GT9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = testAuthdog/Info.plist;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qpay.testAuthdog;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+		9341EF062E80F30900981A35 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qpay.testAuthdogTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/testAuthdog.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/testAuthdog";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		9341EF072E80F30900981A35 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qpay.testAuthdogTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/testAuthdog.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/testAuthdog";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+		9341EF092E80F30900981A35 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qpay.testAuthdogUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = testAuthdog;
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		9341EF0A2E80F30900981A35 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qpay.testAuthdogUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = testAuthdog;
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9341EEDB2E80F30800981A35 /* Build configuration list for PBXProject "testAuthdog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9341EF002E80F30900981A35 /* Debug */,
+				9341EF012E80F30900981A35 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9341EF022E80F30900981A35 /* Build configuration list for PBXNativeTarget "testAuthdog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9341EF032E80F30900981A35 /* Debug */,
+				9341EF042E80F30900981A35 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9341EF052E80F30900981A35 /* Build configuration list for PBXNativeTarget "testAuthdogTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9341EF062E80F30900981A35 /* Debug */,
+				9341EF072E80F30900981A35 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9341EF082E80F30900981A35 /* Build configuration list for PBXNativeTarget "testAuthdogUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9341EF092E80F30900981A35 /* Debug */,
+				9341EF0A2E80F30900981A35 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		933EB81C2E83D6D60080195D /* XCRemoteSwiftPackageReference "Moya" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Moya/Moya";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 15.0.3;
+			};
+		};
+		9341EF1C2E82381F00981A35 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+		9341EF1F2E82889400981A35 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.3.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		933EB81D2E83D70B0080195D /* Moya */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 933EB81C2E83D6D60080195D /* XCRemoteSwiftPackageReference "Moya" */;
+			productName = Moya;
+		};
+		9341EF232E82909B00981A35 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9341EF1F2E82889400981A35 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		9341EF252E8293D100981A35 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9341EF1C2E82381F00981A35 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		9341EF272E8293D100981A35 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9341EF1C2E82381F00981A35 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		9341EF292E82959E00981A35 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9341EF1F2E82889400981A35 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 9341EED82E80F30800981A35 /* Project object */;
+}

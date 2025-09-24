@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>google</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.446167630018-48rg15l725gt0i1vo7hde7u23rrn8c81</string>
+			</array>
+		</dict>
+	</array>
+    <!-- 手動補上 CLIENT_ID (避免 No active configuration 錯誤) -->
+    <key>GIDClientID</key>
+        <string>446167630018-48rg15l725gt0i1vo7hde7u23rrn8c81.apps.googleusercontent.com</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>ruizi_tai_kong.ttf</string>
+	</array>
+</dict>
+</plist>
