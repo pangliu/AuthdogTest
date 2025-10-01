@@ -12,8 +12,7 @@ enum AuthApi {
     case googleLogin(request: GoogleSsoRequest)
 }
 
-extension AuthApi: TargetType {
-    var baseURL: URL { URL(string: "https://your.api.base.url")! }
+extension AuthApi: EnvironmentTargetType {
     
     var path: String {
         switch self {

@@ -18,6 +18,13 @@ struct TestAuthdogApp: App {
    }
     var body: some Scene {
         WindowGroup {
+            // 建立 HeaderProvider
+//            let headerProvider = DefaultHeaderProvider()
+            // 建立 Repository
+//            let authRepository = AuthRepository(headerProvider: headerProvider)
+            // 建立 ViewModel
+//            let viewModel = LoginViewModel(authRepository: authRepository)
+//            LoginView(viewModel: <#T##LoginViewModel#>)
             LoginView()
         }
     }

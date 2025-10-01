@@ -15,12 +15,14 @@
 			</array>
 		</dict>
 	</array>
-    <!-- 手動補上 CLIENT_ID (避免 No active configuration 錯誤) -->
-    <key>GIDClientID</key>
-        <string>446167630018-48rg15l725gt0i1vo7hde7u23rrn8c81.apps.googleusercontent.com</string>
+	<key>GIDClientID</key>
+	<string>446167630018-48rg15l725gt0i1vo7hde7u23rrn8c81.apps.googleusercontent.com</string>
 	<key>UIAppFonts</key>
 	<array>
 		<string>ruizi_tai_kong.ttf</string>
 	</array>
+    <!-- 新增 API_BASE_URL -->
+   <key>API_BASE_URL</key>
+   <string>$(API_BASE_URL)</string>
 </dict>
 </plist>

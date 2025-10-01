@@ -19,6 +19,7 @@ class HeaderPlugin: PluginType {
     func prepare(_ request: URLRequest, target: TargetType) -> URLRequest {
         var request = request
         let headers = headerProvider.headers(for: headerType)
+        print("🔹 Request Headers for \(target):", headers)
         headers.forEach { key, value in
             request.setValue(value, forHTTPHeaderField: key)
         }

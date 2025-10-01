@@ -11,15 +11,16 @@ import GoogleSignIn
 import FirebaseAuth
 
 struct LoginView: View {
+
+    @StateObject private var viewModel: LoginViewModel
     
-//    init() {
-//            for family in UIFont.familyNames {
-//                for name in UIFont.fontNames(forFamilyName: family) {
-//                    print("font name:" + name)
-//                }
-//            }
-//        }
-    
+    @MainActor
+    init(viewModel: LoginViewModel? = nil) {
+        let headerProvider = DefaultHeaderProvider()
+        let repo = AuthRepository(headerProvider: headerProvider)
+        _viewModel = StateObject(wrappedValue: viewModel ?? LoginViewModel(authRepository: repo))
+    }
+
     var body: some View {
         ZStack {
             // 背景色全黑
@@ -45,25 +46,23 @@ struct LoginView: View {
                         Image("ic_google_login")
                             .resizable()
                             .frame(width: 20, height: 20)
-
-                        Spacer() // 撐開空間，讓文字跑到中間
+                            .padding(.leading, 20)
 
                         // 中間文字
-                        Text("Login")
+                        Text("Google Login")
                             .foregroundColor(.white)
-//                            .font(.custom("RuiziTaiKong-Regular", size: 20))
-                            .frame(maxWidth: .infinity, alignment: .center)
                             .fontWeight(.bold)
-                        Spacer() // 再加一個保持對稱
+                            .font(.system(size: 20))
+                            .padding(.trailing, 20)
                     }
-                    .padding()
+                    .padding(.vertical, 10)
                     .background(Color.black)
                        .clipShape(Capsule()) // 圓角膠囊形狀
                        .overlay(
-                        Capsule().stroke(Color.color_00ed67, lineWidth: 2) // 藍色邊框
+                        Capsule().stroke(Color.color_00ed67, lineWidth: 2)
                        )
                 }
-                .padding(.top, 30)
+                .padding(.top, 20)
                 Spacer()    // 這樣會填滿剩下的空間
             }
             .padding(.horizontal, 30)
@@ -71,38 +70,46 @@ struct LoginView: View {
     }
     
     func signInWithGoogle() {
-            guard let presentingViewController = UIApplication.shared.connectedScenes
-                .compactMap({ $0 as? UIWindowScene })
-                .first?.windows.first?.rootViewController else {
-                    print("No root view controller")
-                    return
-            }
-
-            GIDSignIn.sharedInstance.signIn(withPresenting: presentingViewController) { result, error in
-                if let error = error {
-                    print("Google Sign-In error: \(error.localizedDescription)")
-                    return
-                }
-
-                guard let user = result?.user,
-                      let idToken = user.idToken?.tokenString else { return }
-                
-                print("Google Sign-In: \(idToken)")
-
-//                let credential = GoogleAuthProvider.credential(withIDToken: idToken,
-//                                                               accessToken: user.accessToken.tokenString)
-//
-//                Auth.auth().signIn(with: credential) { authResult, error in
-//                    if let error = error {
-//                        print("Firebase sign-in error: \(error.localizedDescription)")
-//                    } else {
-//                        print("User signed in: \(authResult?.user.email ?? "")")
-//                    }
-//                }
-            }
+        guard let presentingViewController = UIApplication.shared.connectedScenes
+            .compactMap({ $0 as? UIWindowScene })
+            .first?.windows.first?.rootViewController else {
+                print("No root view controller")
+                return
         }
+
+//        GIDSignIn.sharedInstance.signIn(withPresenting: presentingViewController) { result, error in
+//            if let error = error {
+//                print("Google Sign-In error: \(error.localizedDescription)")
+//                return
+//            }
+//
+//            guard let user = result?.user,
+//                  let idToken = user.idToken?.tokenString else { return }
+//            
+//            print("Google Sign-In: \(idToken)")
+//        }
+        
+        // async 呼叫 viewModel
+        Task {
+            await viewModel.signInWithGoogle(presentingViewController: presentingViewController)
+        }
+    }
 }
 
-#Preview {
-    LoginView()
+//#Preview {
+//    let headerProvider = DefaultHeaderProvider()
+//    let fakeAuthRepository = AuthRepository(headerProvider: headerProvider)
+//    let viewModel = LoginViewModel(authRepository: fakeAuthRepository)
+//    
+//    LoginView(viewModel: viewModel)
+//}
+
+struct LoginView_Previews: PreviewProvider {
+    static var previews: some View {
+        let headerProvider = DefaultHeaderProvider()
+        let fakeAuthRepository = AuthRepository(headerProvider: headerProvider)
+        let viewModel = LoginViewModel(authRepository: fakeAuthRepository)
+        
+        return LoginView(viewModel: viewModel)
+    }
 }
